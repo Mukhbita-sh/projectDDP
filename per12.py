@@ -22,4 +22,4 @@ if file is not None:
     tab2.bar_chart(data, x="ID_Mahasiswa", y="Total_Pengeluaran_IDR")
 
 else:
-    st.info("Unggah CSV data pengeluaran mahasiswa")
+    st.info("Unggah CSV data pengeluaran")
